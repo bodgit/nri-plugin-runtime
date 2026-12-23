@@ -39,5 +39,5 @@ podPriorityClassName: system-node-critical
 initContainerImage:
   registry: ghcr.io
   repository: containers/nri-plugins/nri-config-manager
-  tag: v0.12.2@sha256:c75524531ed8f100f19abf410eb47bc0674eb5e33d25c00b72ca1665a1d30b5c
+  tag: v0.16.0@sha256:3700a718f4cf1ad6b92ee2ca70724d073dd58c75b57c1b02487d151242395db9
   pullPolicy: IfNotPresent
